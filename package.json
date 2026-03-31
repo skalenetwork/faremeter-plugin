@@ -1,0 +1,59 @@
+{
+  "name": "@skalenetwork/faremeter-plugin",
+  "version": "0.1.0",
+  "description": "SKALE Network confidential payment plugin for x402 payment protocol. Encrypted and confidential token payments on SKALE chains.",
+  "type": "module",
+  "main": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.ts"
+    },
+    "./client": {
+      "import": "./dist/client/index.mjs",
+      "types": "./dist/client/index.d.ts"
+    },
+    "./server": {
+      "import": "./dist/server/index.mjs",
+      "types": "./dist/server/index.d.ts"
+    },
+    "./facilitator": {
+      "import": "./dist/facilitator/index.mjs",
+      "types": "./dist/facilitator/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "skale",
+    "faremeter",
+    "payment",
+    "metering",
+    "plugin",
+    "web3"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@skalenetwork/bite": "^0.8.1",
+    "@faremeter/types": "^0.19.0",
+    "@faremeter/fetch": "^0.19.0",
+    "viem": "^2.21.0",
+    "arktype": "^2.0.0"
+  },
+  "devDependencies": {
+    "tsdown": "^0.6.0",
+    "typescript": "^5.6.0",
+    "@types/node": "^22.10.0"
+  },
+  "peerDependencies": {
+    "viem": "^2.21.0"
+  }
+}
