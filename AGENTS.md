@@ -1,10 +1,12 @@
 # @skalenetwork/faremeter-plugin
 
-SKALE Network confidential payment plugin for x402 payment protocol. **Encrypted transactions by default on all SKALE chains.**
+**A faremeter plugin for SKALE Network.** Provides encrypted and confidential token payment handlers for the x402 protocol on SKALE chains.
+
+> This is a plugin for [faremeter](https://faremeter.xyz), not a standalone library. It extends faremeter's infrastructure with SKALE-specific payment capabilities.
 
 ## Overview
 
-Provides SKALE-specific handlers for faremeter's x402 payment infrastructure:
+This plugin provides SKALE-specific handlers that plug into faremeter's existing middleware and fetch infrastructure:
 
 - **Client** (`@skalenetwork/faremeter-plugin/client`) - `PaymentHandler` for encrypted payments via `@faremeter/fetch`
 - **Server** (`@skalenetwork/faremeter-plugin/server`) - `FacilitatorHandler` for settlement via `@faremeter/middleware` or `@faremeter/facilitator`
@@ -13,6 +15,8 @@ Provides SKALE-specific handlers for faremeter's x402 payment infrastructure:
 - ✅ **Automatic BITE v1 encryption** - All transactions encrypted by default
 - ✅ **Auto-detects confidential tokens** - eUSDC automatically uses confidential mode
 - ✅ **Gasless by default** - Server pays gas via EIP-3009/EIP-2612
+
+**Note:** This plugin does NOT duplicate faremeter's infrastructure. Instead, it provides SKALE-specific handlers that plug into faremeter's existing systems.
 
 ## Quick Start
 

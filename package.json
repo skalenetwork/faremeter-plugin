@@ -1,7 +1,7 @@
 {
   "name": "@skalenetwork/faremeter-plugin",
   "version": "0.1.0",
-  "description": "SKALE Network confidential payment plugin for x402 payment protocol. Encrypted and confidential token payments on SKALE chains.",
+  "description": "A faremeter plugin for SKALE Network. Provides encrypted and confidential token payment handlers for x402 protocol on SKALE chains.",
   "type": "module",
   "main": "./dist/index.mjs",
   "types": "./dist/index.d.ts",
@@ -34,12 +34,15 @@
   "keywords": [
     "skale",
     "faremeter",
+    "faremeter-plugin",
+    "x402",
     "payment",
     "metering",
     "plugin",
-    "web3"
+    "web3",
+    "blockchain"
   ],
-  "author": "",
+  "author": "Sawyer Cutler <sawyer@dirtroad.dev>",
   "license": "MIT",
   "dependencies": {
     "@skalenetwork/bite": "^0.8.1",
